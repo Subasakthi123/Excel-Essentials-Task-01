@@ -31,5 +31,9 @@ This project is part of my Data Analytics internship at Training Trains. The obj
 
 ## Internship
 Training Trains – Data Analytics Internship
+## Files Included
+
+- `Sales_Before (1).xlsx` – Original messy sales data.
+- `SALES_AFTER.xlsx` – Cleaned sales data after performing data cleaning operations.
 
 **Task:** Excel Essentials – Task 01
